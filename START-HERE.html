@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Start here: Claude Code Starter</title>
+<style>
+  :root { color-scheme: light; --ink:#1d2a2c; --soft:#566669; --line:#d5dedd; --paper:#f5f8f7; --teal:#0b6b66; --tint:#e0efed; --amber:#8a4b00; --amber-tint:#fdf0dc; --red:#9c2b22; --red-tint:#fbe7e4; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.55 -apple-system, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:56px 24px 80px; }
+  h1 { font-size:42px; line-height:1.1; letter-spacing:-.02em; margin:0 0 12px; text-wrap:balance; }
+  h2 { font-size:26px; letter-spacing:-.01em; margin:64px 0 16px; }
+  h3 { font-size:18px; margin:0 0 6px; }
+  p { margin:0 0 12px; max-width:62ch; }
+  .lead { font-size:20px; color:var(--soft); }
+  a { color:var(--teal); }
+  code, kbd { font:.9em ui-monospace, Menlo, monospace; background:var(--tint); padding:2px 6px; border-radius:5px; }
+  ol.steps { list-style:none; margin:0; padding:0; counter-reset:s; }
+  ol.steps li { counter-increment:s; position:relative; padding:0 0 24px 56px; }
+  ol.steps li::before { content:counter(s); position:absolute; left:0; top:0; width:36px; height:36px; border-radius:50%; background:var(--teal); color:#fff; font-weight:600; display:grid; place-items:center; }
+  ol.steps li:not(:last-child)::after { content:""; position:absolute; left:17px; top:42px; bottom:6px; width:2px; background:var(--line); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px; }
+  .two { grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+  .card p:last-child { margin-bottom:0; }
+  .say { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:14px; }
+  .say blockquote { margin:8px 0 0; padding:12px 14px; background:var(--tint); border-radius:8px; }
+  .scroll { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); }
+  th, td { text-align:left; vertical-align:top; padding:12px 16px; border-bottom:1px solid var(--line); }
+  th { font-size:14px; color:var(--soft); }
+  .lights .card { border-top:5px solid var(--teal); }
+  .lights .ask { border-top-color:#d98a1f; background:var(--amber-tint); }
+  .lights .stop { border-top-color:var(--red); background:var(--red-tint); }
+  .ask h3 { color:var(--amber); } .stop h3 { color:var(--red); }
+  svg { width:100%; height:auto; display:block; }
+  ul { padding-left:20px; margin:0; } li { margin-bottom:6px; }
+  @media (max-width:560px) { h1 { font-size:33px; } main { padding-top:36px; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Your first week with Claude Code</h1>
+  <p class="lead">Claude Code is Claude with hands: it can read, create and change files on your Mac. You say what you want in plain words, and it asks before it acts.</p>
+
+  <h2>Set up</h2>
+  <ol class="steps">
+    <li><h3>Install the app</h3><p>Get the <a href="https://claude.ai/claude-code/desktop-download?platform=mac">Claude desktop app</a> and sign in. You need a paid Claude plan.</p></li>
+    <li><h3>Open this folder in the Code tab</h3><p>Click <b>Code</b> in the sidebar. Under the message box, choose <b>Local</b>, then <b>Open folder…</b>, and pick the folder this page came from.</p></li>
+    <li><h3>Type <code>/setup</code></h3><p>Answer five quick questions. Claude shows you what it will change and waits for your yes.</p></li>
+    <li><h3>Start a new session</h3><p>Make a new folder for your first project, open it, and pick something below.</p></li>
+  </ol>
+
+  <h2>Three first projects</h2>
+  <p>Paste one in and change the details. Put copies of your files in the folder, not the originals.</p>
+  <div class="say"><h3>Tidy a messy folder</h3><blockquote>Look through this folder and suggest a simple way to organize it. Show me the list of moves first. Don't delete anything.</blockquote></div>
+  <div class="say"><h3>Turn notes into one page</h3><blockquote>Read every file in this folder in full. Make a one-page summary I can print, with the decisions and open questions. If something is unclear, list it instead of guessing.</blockquote></div>
+  <div class="say"><h3>Make a small web page</h3><blockquote>/plan-first I want a one-page website for my neighborhood book club, with the next date, the book and how to join. Ask me what you need. Just a file on my Mac, nothing online.</blockquote></div>
+
+  <h2>How a good session goes</h2>
+  <svg viewBox="0 0 820 150" role="img" aria-label="Say what done looks like, agree on a plan, let Claude work, check the result, then wrap up">
+    <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#566669"/></marker></defs>
+    <g stroke="#566669" stroke-width="2" marker-end="url(#a)"><path d="M142 60H164"/><path d="M310 60H332"/><path d="M478 60H500"/><path d="M646 60H668"/></g>
+    <g fill="#fff" stroke="#0b6b66" stroke-width="2"><rect x="2" y="20" width="138" height="80" rx="12"/><rect x="170" y="20" width="138" height="80" rx="12"/><rect x="338" y="20" width="138" height="80" rx="12"/><rect x="506" y="20" width="138" height="80" rx="12"/><rect x="674" y="20" width="138" height="80" rx="12"/></g>
+    <g font-family="-apple-system, Helvetica, Arial, sans-serif" text-anchor="middle" fill="#1d2a2c">
+      <g font-size="18" font-weight="600"><text x="71" y="55">Say it</text><text x="239" y="55">Plan</text><text x="407" y="55">Work</text><text x="575" y="55">Check</text><text x="743" y="55">Wrap up</text></g>
+      <g font-size="14" fill="#566669"><text x="71" y="78">what done is</text><text x="239" y="78">/plan-first</text><text x="407" y="78">step by step</text><text x="575" y="78">open the file</text><text x="743" y="78">/wrap-up</text></g>
+    </g>
+    <text x="410" y="135" text-anchor="middle" font-size="15" fill="#566669" font-family="-apple-system, Helvetica, Arial, sans-serif">New topic? New session.</text>
+  </svg>
+
+  <h2>What the safety checks do</h2>
+  <div class="grid lights">
+    <div class="card"><h3>Goes ahead</h3><p>Reading files in your project and looking around.</p></div>
+    <div class="card ask"><h3>Asks you first</h3><p>Changing files, deleting, uploading code, or running a script from the internet.</p></div>
+    <div class="card stop"><h3>Blocked</h3><p>Deleting a whole personal folder, erasing a disk, or opening common password and key files.</p></div>
+  </div>
+  <p style="margin-top:16px">This is a seat belt, not a wall. It can miss things, so read each request before you say yes, and keep a backup such as Time Machine. If a request makes no sense to you, ask: "What does this do, and what could go wrong?"</p>
+
+  <h2>Worth knowing</h2>
+  <div class="scroll"><table>
+    <tr><th>Type or press</th><th>What happens</th></tr>
+    <tr><td><code>@</code></td><td>Pick a file to talk about</td></tr>
+    <tr><td><code>/</code></td><td>See every command and skill you have</td></tr>
+    <tr><td><code>/plan-first</code></td><td>Agree on a short plan before anything changes</td></tr>
+    <tr><td><code>/vet-code</code></td><td>Check something from the internet before installing it</td></tr>
+    <tr><td><code>/wrap-up</code></td><td>Save notes for next time</td></tr>
+    <tr><td><code>/memory</code></td><td>See what Claude remembers</td></tr>
+    <tr><td>Stop button</td><td>Interrupt Claude at any point, then tell it what to change</td></tr>
+  </table></div>
+
+  <h2>When something goes wrong</h2>
+  <div class="grid two">
+    <div class="card"><h3>It misunderstood</h3><p>Press stop. Say what you meant and show an example of what good looks like.</p></div>
+    <div class="card"><h3>It changed the wrong thing</h3><p>Ask: "Show me what you changed, and put it back." This is why you practice on copies.</p></div>
+    <div class="card"><h3>It keeps going in circles</h3><p>Start a new session and describe the goal again, with what you learned.</p></div>
+    <div class="card"><h3>You doubt an answer</h3><p>Ask: "Where did you get that? Show me the line." Check anything that matters yourself.</p></div>
+  </div>
+
+  <h2>How Claude remembers</h2>
+  <div class="grid">
+    <div class="card"><h3>Your house rules</h3><p>One text file, read every session. If you correct Claude twice on the same thing, ask it to add a rule.</p></div>
+    <div class="card"><h3>Project notes</h3><p>Each project folder can have its own notes. <code>/wrap-up</code> keeps them current and short.</p></div>
+    <div class="card"><h3>Auto memory</h3><p>Claude also saves useful things on its own. Look through it now and then, and delete what is no longer true.</p></div>
+  </div>
+  <p style="margin-top:16px">These are plain text files. Keep passwords, account numbers and private family details out of them.</p>
+
+  <h2>What to skip for now</h2>
+  <ul>
+    <li>Big skill packs. Add one when you have needed it three times.</li>
+    <li>Letting Claude work without asking. Stay in <b>Manual</b> mode until you can tell a good request from a strange one.</li>
+    <li>Connecting email or bank accounts. Start with files.</li>
+  </ul>
+</main>
+</body>
+</html>
