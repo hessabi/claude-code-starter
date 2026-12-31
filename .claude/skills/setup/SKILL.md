@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Install the Claude Code starter kit on this Mac. Interviews the person, previews every change, then installs house rules, safety settings and three skills. Use when they say "set me up", "install the kit", "start", or "remove the kit".
+description: Install the Claude Code starter kit on this Mac. Interviews the person, previews every change, then installs house rules, safety settings and four skills. Use when they say "set me up", "install the kit", "start", or "remove the kit".
 ---
 
 # Set up the starter kit
@@ -52,8 +52,8 @@ If the installer reports an error, show it as it is, say what it means, and stop
 Run `bash install.sh --check` and report the result. Then tell them:
 
 - Start a new session so everything loads.
-- The three things to type: `/plan-first`, `/vet-code`, `/wrap-up`.
-- Pick a first project from `START-HERE.html`.
+- The four things to type: `/new-project`, `/plan-first`, `/vet-code`, `/wrap-up`.
+- Pick a first project from `START-HERE.html`, and type `/new-project` to make a folder for it.
 
 ## Removing the kit
 

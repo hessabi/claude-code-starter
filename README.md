@@ -2,7 +2,7 @@
 
 A small, careful setup for your first week with Claude Code on a Mac. No coding needed.
 
-Most starter kits hand you a hundred skills. This one gives you a short set of house rules, a few safety checks, and three skills, taken from a setup used every day and rewritten so anyone can use it.
+Most starter kits hand you a hundred skills. This one gives you a short set of house rules, a few safety checks, and four skills, taken from a setup used every day and rewritten so anyone can use it.
 
 ## Set it up
 
@@ -21,13 +21,16 @@ Then open `START-HERE.html` from the folder. It has your first projects, the hab
 
 | Part | What it does |
 |---|---|
-| **House rules** | A plain-text file Claude reads every session: what to call you, be brief, don't make things up, ask before deleting |
+| **House rules** | A plain-text file Claude reads every session: what to call you, be brief, don't make things up, ask before deleting, where files go |
 | **Safety checks** | Asks before deleting files or uploading code. Blocks reading common password and key files. Stops a few commands that could wipe your Mac |
+| `/new-project` | Make a tidy folder for a new project, with a notes file Claude reads each session |
 | `/plan-first` | Agree on a one-minute plan before a bigger task |
 | `/vet-code` | Check a skill, plugin or script from the internet before you install it |
 | `/wrap-up` | End a session with notes, so the next one picks up where you left off |
 
-[How memory works, and habits worth having](docs/memory-and-habits.md)
+[How memory works, where projects live, and habits worth having](docs/memory-and-habits.md)
+
+[How to organize your CLAUDE.md files and keep them current](docs/claude-md-guide.md)
 
 ## Good to know
 

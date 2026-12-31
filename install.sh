@@ -13,7 +13,7 @@ settings="$target/settings.json"
 state="$kit_home/state.json"
 guard="$kit_home/guard.sh"
 hook_command="/bin/bash \"$guard\""
-skills="plan-first vet-code wrap-up"
+skills="new-project plan-first vet-code wrap-up"
 mode=install
 rules=""
 

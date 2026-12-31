@@ -45,6 +45,7 @@ bash install.sh --dry-run >/dev/null; expect "dry run changes nothing" no "$([ -
 bash install.sh --rules kit/CLAUDE.template.md >/dev/null 2>&1; expect "refuses unfilled rules" 1 $?
 bash install.sh --rules "$box/rules.md" >/dev/null; expect "fresh install" 0 $?
 bash install.sh --check >/dev/null; expect "check passes" 0 $?
+for s in kit/skills/*/; do s=$(basename "$s"); expect "installs /$s" yes "$([ -f "$CLAUDE_CONFIG_DIR/skills/$s/SKILL.md" ] && echo yes)"; done
 cp "$CLAUDE_CONFIG_DIR/settings.json" "$box/one.json"
 bash install.sh >/dev/null; expect "second install changes no settings" same "$(cmp -s "$box/one.json" "$CLAUDE_CONFIG_DIR/settings.json" && echo same || echo different)"
 hook=$(plutil -extract hooks.PreToolUse.0.hooks.0.command raw -o - "$CLAUDE_CONFIG_DIR/settings.json")

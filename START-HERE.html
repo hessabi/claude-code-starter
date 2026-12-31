@@ -50,7 +50,7 @@
     <li><h3>Install the app</h3><p>Get the <a href="https://claude.ai/claude-code/desktop-download?platform=mac">Claude desktop app</a> and sign in. You need a paid Claude plan.</p></li>
     <li><h3>Open this folder in the Code tab</h3><p>Click <b>Code</b> in the sidebar. Under the message box, choose <b>Local</b>, then <b>Open folder…</b>, and pick the folder this page came from.</p></li>
     <li><h3>Type <code>/setup</code></h3><p>Answer five quick questions. Claude shows you what it will change and waits for your yes.</p></li>
-    <li><h3>Start a new session</h3><p>Make a new folder for your first project, open it, and pick something below.</p></li>
+    <li><h3>Start a new session</h3><p>Type <code>/new-project</code> to make a folder for your first project. Open that folder, and pick something below.</p></li>
   </ol>
 
   <h2>Three first projects</h2>
@@ -58,6 +58,23 @@
   <div class="say"><h3>Tidy a messy folder</h3><blockquote>Look through this folder and suggest a simple way to organize it. Show me the list of moves first. Don't delete anything.</blockquote></div>
   <div class="say"><h3>Turn notes into one page</h3><blockquote>Read every file in this folder in full. Make a one-page summary I can print, with the decisions and open questions. If something is unclear, list it instead of guessing.</blockquote></div>
   <div class="say"><h3>Make a small web page</h3><blockquote>/plan-first I want a one-page website for my neighborhood book club, with the next date, the book and how to join. Ask me what you need. Just a file on my Mac, nothing online.</blockquote></div>
+
+  <h2>Where your projects live</h2>
+  <p>One <code>Claude</code> folder in your home folder, one folder inside it per project. Type <code>/new-project</code> and Claude makes it for you.</p>
+  <div class="card scroll"><svg style="min-width:560px" viewBox="0 0 640 232" role="img" aria-label="A Claude folder holding a project folder, which holds CLAUDE.md, originals, work and finished">
+    <g fill="none" stroke="#b9c7c5" stroke-width="2"><path d="M22 38V62H44"/><path d="M62 76V206H86M62 104H86M62 138H86M62 172H86"/></g>
+    <g font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#1d2a2c">
+      <text x="10" y="28" font-size="18" font-weight="600" fill="#0b6b66">Claude</text>
+      <text x="50" y="68" font-size="18" font-weight="600" fill="#0b6b66">book-club-site</text>
+      <text x="96" y="109" font-weight="600">CLAUDE.md</text><text x="250" y="109" fill="#566669">notes Claude reads each session</text><text x="96" y="143" font-weight="600">originals</text><text x="250" y="143" fill="#566669">copies of your source files, never edited</text><text x="96" y="177" font-weight="600">work</text><text x="250" y="177" fill="#566669">drafts and things in progress</text><text x="96" y="211" font-weight="600">finished</text><text x="250" y="211" fill="#566669">what you print, send or share</text>
+    </g>
+  </svg></div>
+  <ul style="margin-top:16px">
+    <li><b>Open the project folder</b> in the Code tab, not the whole Claude folder.</li>
+    <li><b>Stay off Desktop and Documents.</b> iCloud may sync those while Claude is changing files.</li>
+    <li><b>Copy files into <code>originals</code>,</b> don't move them. It is a house rule, not a lock.</li>
+    <li><b>Put the date first</b> when it matters: <code>2026-12-31-budget</code>, not <code>budget-final-v2</code>.</li>
+  </ul>
 
   <h2>How a good session goes</h2>
   <svg viewBox="0 0 820 150" role="img" aria-label="Say what done looks like, agree on a plan, let Claude work, check the result, then wrap up">
@@ -85,6 +102,7 @@
     <tr><th>Type or press</th><th>What happens</th></tr>
     <tr><td><code>@</code></td><td>Pick a file to talk about</td></tr>
     <tr><td><code>/</code></td><td>See every command and skill you have</td></tr>
+    <tr><td><code>/new-project</code></td><td>Make a tidy folder for a new project</td></tr>
     <tr><td><code>/plan-first</code></td><td>Agree on a short plan before anything changes</td></tr>
     <tr><td><code>/vet-code</code></td><td>Check something from the internet before installing it</td></tr>
     <tr><td><code>/wrap-up</code></td><td>Save notes for next time</td></tr>
@@ -107,6 +125,20 @@
     <div class="card"><h3>Project notes</h3><p>Each project folder can have its own notes. <code>/wrap-up</code> keeps them current and short.</p></div>
     <div class="card"><h3>Auto memory</h3><p>Claude also saves useful things on its own. Look through it now and then, and delete what is no longer true.</p></div>
   </div>
+  <h3 style="margin-top:28px">What goes in a project's CLAUDE.md</h3>
+  <div class="scroll"><table>
+    <tr><th>Section</th><th>What to write</th><th>When it changes</th></tr>
+    <tr><td><b>What this is</b></td><td>One or two sentences</td><td>Rarely</td></tr>
+    <tr><td><b>Done when</b></td><td>How you will know it worked</td><td>When the goal changes</td></tr>
+    <tr><td><b>Where things go</b></td><td>What each folder is for</td><td>When you add a folder</td></tr>
+    <tr><td><b>Rules for this project</b></td><td>Clear lines, such as "Use first names only"</td><td>When you correct Claude twice</td></tr>
+    <tr><td><b>Recent changes</b></td><td>The ten newest, dated</td><td>Every <code>/wrap-up</code></td></tr>
+  </table></div>
+  <ul style="margin-top:16px">
+    <li><b>True everywhere?</b> House rules. <b>True here only?</b> The project file. Say it in one place.</li>
+    <li><b>When a fact changes, change the old line.</b> If two lines disagree, Claude may follow either.</li>
+    <li><b>Keep it under 200 lines.</b> Ask: "What in here is old, repeated or too vague? Show me before you cut."</li>
+  </ul>
   <p style="margin-top:16px">These are plain text files. Keep passwords, account numbers and private family details out of them.</p>
 
   <h2>What to skip for now</h2>

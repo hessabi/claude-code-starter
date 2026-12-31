@@ -14,6 +14,8 @@ Claude starts each session fresh. What it knows about you comes from files on yo
 
 Type `/memory` to see these files or turn auto memory off.
 
+What to put in each `CLAUDE.md`, and how to keep it current: [Your CLAUDE.md files](claude-md-guide.md).
+
 ## Keep memory useful
 
 - **One fact per note.** Easier to fix, easier to delete.
@@ -23,6 +25,27 @@ Type `/memory` to see these files or turn auto memory off.
 - **Cap the history.** Keep the ten newest changes in the project file and move older ones to an archive. `/wrap-up` does this.
 - **Remove what is no longer true.** An old note is worse than no note.
 - **Never store passwords, account numbers or private family details.** These are plain text files.
+
+## Where projects live
+
+Keep one folder called `Claude` in your home folder, with one folder inside it per project. `/new-project` makes this for you:
+
+```
+Claude/
+  book-club-site/
+    CLAUDE.md     what this is, how it works, recent changes
+    originals/    copies of your source files, never edited
+    work/         drafts and things in progress
+    finished/     what you print, send or share
+```
+
+- **Open the project folder, not the whole `Claude` folder.** Claude then reads that project's notes and stays out of the others.
+- **Stay off Desktop and Documents.** iCloud may sync those, and syncing can clash with files while Claude is changing them.
+- **Copy into `originals`, don't move.** The real file stays where it was.
+- **Date first when it matters.** `2026-12-31-budget` sorts itself. `budget-final-v2-FINAL` does not.
+- **`Claude` and `.claude` are different.** `Claude` is yours, for projects. The hidden `.claude` folder holds settings, so leave it alone.
+
+This is a habit, not a lock: `originals` is protected by a house rule, not by your Mac. Keep a backup.
 
 ## Habits
 

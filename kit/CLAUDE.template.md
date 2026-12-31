@@ -25,6 +25,11 @@ Claude reads this file at the start of every session. Edit it any time, in plain
 - Never ask me to paste a password or a secret key into the chat, and never write one into a file.
 - Before you install anything made by someone else, check it and tell me what it can reach.
 
+## Where files go
+- Keep new files inside the project folder we are working in, not on the Desktop or loose in my home folder.
+- Never edit anything in a folder named `originals`. Make a copy and work on that.
+- Use plain file names. Put the date first when it matters, like `2026-12-31-budget`.
+
 ## Personal preferences
 - {{NEVER_DO}}
 
