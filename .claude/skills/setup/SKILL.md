@@ -26,6 +26,8 @@ Ask with the AskUserQuestion tool if you have it, otherwise one question at a ti
 4. Which folders or files should I never change? (for example family photos or tax records)
 5. Is there anything I should never write or do for you? (words you dislike, topics to keep private)
 
+If they name folders or files in question 4, tell them plainly: this is an instruction Claude follows, not a lock. Nothing on the Mac enforces it, so they should keep a backup and not open Claude Code in those folders.
+
 Do not ask for passwords, account numbers, addresses, or anything else sensitive. If they offer some, leave it out of the file and say why: this file is plain text, and Claude reads it in every session.
 
 ## 3. Draft the house rules
